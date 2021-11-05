@@ -1,5 +1,6 @@
 Welcome to the discord_clone_2 wiki!
 
+[[Backend Routes]]
 
 [[DB brainstorm]]
 
@@ -10,3 +11,5 @@ Welcome to the discord_clone_2 wiki!
 [[MVP's]]
 
 [[React Component Design]]
+
+[[State Shape]]
