@@ -47,3 +47,13 @@
 * content - not nullable
 
 * sent_date
+
+## last_visited table
+
+* id
+
+* user_id
+
+* server_id
+
+* channel_id
